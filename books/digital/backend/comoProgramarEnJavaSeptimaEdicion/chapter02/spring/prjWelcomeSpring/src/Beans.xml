@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Libro: Como Programar en Java Septima Edición
+ *Autor(es): Paul J. Deitel y Harvey M. Deitel. 
+ *Capitulo 2: Introducción a las aplicaciones en Java
+ *01.-Primer programa en Java (pag. 36): Imprime un texto en pantalla en consola con Spring, sin IDE.       
+-->
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xmlns:context="http://www.springframework.org/schema/context"
+xsi:schemaLocation="http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans-3.1.xsd
+http://www.springframework.org/schema/context
+http://www.springframework.org/schema/context/spring-context-3.1.xsd">
+
+    <bean id="welcomeController" class="welcome.controller.WelcomeController">
+        <property name="message" value="¡Bienvenido a la programación en Java!, con spring, desde el bean, la prueba Final"/>
+    </bean>
+</beans>
